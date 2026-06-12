@@ -61,5 +61,21 @@ const employeeInfo = [
   },
 ];
 
+// function addBonusForSelectedDepartment (emp, bonus, dep) {
+//   const filterDepartment = emp.filter((element) => element.department === dep)
+//   const addBonus = filterDepartment.map((element) => element.salary + bonus)
+//   const sum = addBonus.reduce((acc,cur) => acc + cur,0)
+//   return sum
+// };
+
+// clean version
+function addBonusForSelectedDepartment (emp, bonus, dep) {
+  return result = emp
+   .filter((element) => element.department === dep)
+   .map((element) => element.salary + bonus)
+   .reduce((acc,cur) => acc + cur,0)
+};
+
+
 console.log(addBonusForSelectedDepartment(employeeInfo, 5000, "HR")); // 69000
 console.log(addBonusForSelectedDepartment(employeeInfo, 1000, "Operations")); // 67000

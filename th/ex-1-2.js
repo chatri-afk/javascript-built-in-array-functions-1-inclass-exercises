@@ -7,6 +7,13 @@
 */
 
 // Start coding here
+function negativeNum (arr) {
+    return arr.filter((number) => number < 0)
+};
+
+function sumNegativeNumbers (numbers) {
+    return negativeNum(numbers).reduce((acc,cur) => acc + cur)
+};
 
 const numbers1 = [3, -5, 10, 12, -7, 0, 8, 2];
 console.log(sumNegativeNumbers(numbers1)); // -12

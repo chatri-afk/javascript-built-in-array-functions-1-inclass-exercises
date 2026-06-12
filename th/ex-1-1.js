@@ -6,7 +6,15 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ด้านล่าง
 */
 
+/*
+ดูข้อมูลจากโจทธ์ เป็น array แล้วเข้าไปดำเนินก่ารทุกตัว แสดงว่า ต้องใข้ .map()
+ */
+
 // Start coding here
+function exponentialNumber (numbers) {
+    return numbers.map((numbers) => numbers*numbers);
+// return numbers.map((numbers) => numbers ** 2); เขียนอีกแบบ เป็นการยกกำลังสองแทน
+};
 
 const numbers1 = [3, 5, 10, 12];
 console.log(exponentialNumber(numbers1)); // [ 9, 25, 100, 144 ]
